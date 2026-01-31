@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  background-color: #f9fafb;
+  color: #111827;
+}
+#root {
+  min-height: 100vh;
+}
+/* Fix for white text in inputs */
+input,
+textarea,
+select {
+  color: #111827 !important;
+  background-color: #f9fafb !important;
+}
+input::placeholder {
+  color: #9ca3af !important;
+}
